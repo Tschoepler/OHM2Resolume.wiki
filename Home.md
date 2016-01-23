@@ -19,8 +19,8 @@ This map shows an overview of all the mapping. The "toggle button" and "shift bu
 
 ## Example Videos
 
-###Documentation Part 2
-http://vimeo.com/14857846
-
 ###Documentation Part 1
 http://vimeo.com/14839891
+
+###Documentation Part 2
+http://vimeo.com/14857846
