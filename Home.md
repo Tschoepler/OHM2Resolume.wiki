@@ -17,4 +17,4 @@ Next start Resolume again and you should be good to go wild.
 
 This map shows an overview of all the mapping. The "toggle button" and "shift button" are in the lower right area and change the behavior of the other elements.
 
-![MApping map overview](http://tschoepler.net/wp-content/uploads/2011/05/Mapping-Map-new-494x309.jpg)
+![MApping map overview](http://tschoepler.net/wp-content/uploads/2011/05/Mapping-Map-new.jpg)
