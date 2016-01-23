@@ -16,3 +16,11 @@
 This map shows an overview of all the mapping. The "toggle button" and "shift button" are in the lower right area and change the behavior of the other elements.
 
 ![MApping map overview](http://tschoepler.net/wp-content/uploads/2011/05/Mapping-Map-new.jpg)
+
+## Example Videos
+
+###Documentation Part 2
+http://vimeo.com/14857846
+
+###Documentation Part 1
+http://vimeo.com/14839891
